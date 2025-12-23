@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASUS ROG Strix G18</title>
+
+    <style>
+        body {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 0;
+            background-color: dodgerblue;
+            color: whitesmoke;
+            line-height: 1.6;
+        }
+        header {
+            background-color: cornflowerblue;
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba (rgb(0, 123, 255), rgb(1, 72, 131), blue, alpha);
+            text-align: center;
+        }
+        header h1 {
+            color: rgb(255, 255, 255);
+            font-size: 1.5em;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li a {
+            color: antiquewhite;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: block;
+            transition: color 0.3s;
+            font-weight: bold;
+        }
+        nav ul a:hover {
+            color: blueviolet;
+        }
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: rgb(255, 255, 255);
+            color: black;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(rgb(121, 179, 255), rgb(0, 128, 107), blue, alpha);
+            text-align: center;
+        }
+        h2 {
+            color: rgb(204, 0, 27);
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px skyblue;
+            padding-bottom: 10px;
+        }
+        button {
+            background-color: aquamarine;
+            color: rgb(0, 0, 0);
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: rgb(116, 0, 139);
+        }
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>IJACOM</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">หน้าหลัก</a></li>
+                <li><a href="product.html">สินค้า</a></li>
+                <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                <li><a href="contact.html">ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </header>
+        <main>
+            <img src="img/270B0DAF-FC8B-46F5-91E1-6755EA2A4D8E.png" width="39%">
+            <h2>ASUS ROG Strix G18</h2>
+            <p>มาด้วยสเปค AMD Ryzen™ 9 9955HX3D Processor 2.5GHz (144MB Cache, up to 5.4GHz, 16 cores, 32 Threads)</p>
+            <p>NVIDIA® GeForce RTX™ 5070 Ti Laptop GPU ROG Boost: 1565MHz* at 140W (1515MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost) 12GB GDDR7</p>
+            <p>ROG Nebula Display, 16-inch, 2.5K (2560 x 1600, WQXGA) 16:10 aspect ratio, IPS-level, Refresh Rate: 240Hz</p>
+            <p>16GB DDR5-5600 SO-DIMM x 2, Max Capacity: 64GB</p>
+            <p>1TB PCIe® 4.0 NVMe™ M.2 SSD</p>
+            <p>90WHrs, 4S1P, 4-cell Li-ion</p>
+
+            <p>โอ๊ะ ข้อมูลเยอะแยะ มาดูในนี้เลย https://rog.asus.com/th/laptops/rog-strix/rog-strix-g16-2025-g614/spec/</p>
+            
+            <p class="price">ราคา : ฿68,990</p>
+            <button id="add-to-cart">ยัดลงตะกร้า</button>
+        </main>
+
+        <footer>
+        <p>&copy; 2025 IJACOM Technology. All right reserved. Design by Thiwagorn Sriudom</p>
+    </footer>
+
+    <script>
+        const cartButton = document.getElementById(`add-to-cart`);
+        cartButton.addEventListener('click',function(){
+        alert('ASUS ROG Strix G18 ถูกยัดเข้าตะกร้าแล้ว');
+        cartButton.textContent = 'อยู่ในตะกร้าแล้ว';
+        cartButton.style.background = '#95a5a6';
+        
+    });
+    </script>
+    
+</body>
+</html>

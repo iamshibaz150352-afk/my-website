@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IJACOM</title>
+
+    <style>
+        body {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 0;
+            background-color: dodgerblue;
+            color: whitesmoke;
+            line-height: 1.6;
+        }
+        header {
+            background-color: cornflowerblue;
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba (rgb(0, 123, 255), rgb(1, 72, 131), blue, alpha);
+            text-align: center;
+        }
+        header h1 {
+            color: rgb(255, 255, 255);
+            font-size: 1.5em;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li a {
+            color: antiquewhite;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: block;
+            transition: color 0.3s;
+            font-weight: bold;
+        }
+        nav ul a:hover {
+            color: blueviolet;
+        }
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: rgb(255, 255, 255);
+            color: black;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(rgb(121, 179, 255), rgb(0, 128, 107), blue, alpha);
+            text-align: center;
+        }
+        h2 {
+            color: rgb(204, 0, 27);
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px skyblue;
+            padding-bottom: 10px;
+        }
+        button {
+            background-color: aquamarine;
+            color: rgb(0, 0, 0);
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: rgb(116, 0, 139);
+        }
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>IJACOM</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">หน้าหลัก</a></li>
+                <li><a href="product.html">สินค้า</a></li>
+                <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                <li><a href="contact.html">ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>สินค้าทั้งหมด</h2>
+        <div class="product-grid">
+            <div class="product-card">
+            <img src="img/270B0DAF-FC8B-46F5-91E1-6755EA2A4D8E.png" width="39%">
+            <h3>ASUS ROG Strix G18</h3>
+            <p> Intel Core i9 14900HX NVIDIA GeForce RTX 5060 คอมแรงสำหรับเกมเมอร์</p>
+            <p class ="price">฿68,990</p>
+            <a href ="detail-pc.html"><button>ดูรายละเอียด</button></a>
+        </div></div>
+        <div class="product-card">
+            <img src="img/download.png" width="39%">
+            <h3>ASUS Zenbook 14 OLED</h3>
+            <p>Intel Core Ultra น้ำหนักเบา แต่การทำงานไม่เบา</p>
+            <p class="price">฿54,990</p>
+            <button onclick="alert('กรุณาไปหน้ารายละเอียด เพื่อดูข้อมูลเพิ่มเติม');">ดูรายละเอียด</button>
+        </div>
+
+        <div class="product-card">
+            <img src="img/asus-monitor-rog-swift-oled-pg27ucdm-qd-oled-4k-240hz-amd-freesync-premium-pro-g-sync-compatible-4711387815274-1-square_medium.jpg" width="39%">
+            <h3>ASUS ROG Swift OLED PG27UCDM</h3>
+            <p>4K 240Hz QD-OLED ชัดแล้วชัดอีก เห็นยันอะตอม</p>
+            <p class="price">฿49,900</p>
+            <button onclick="alert('กรุณาไปหน้ารายละเอียด เพื่อดูข้อมูลเพิ่มเติม');">ดูรายละเอียด</button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 IJACOM Technology. All right reserved. Design by Thiwagorn Sriudom</p>
+    </footer>
+
+    <script>
+        console.log(`ตอนนี้มีสินค้าที่แสดงอยู่ทั้งหมด ${document.querySelectorAll('.product-card').length}รายการ` )
+    </script>
+</body>
+</html>
